@@ -1,0 +1,6 @@
+{
+  "name": "Mini Sketchpad Studio",
+  "description": "Mobile-first 4-track audio sketchpad studio for recording vocals and guitar, programming 16-step drums, playing touch piano, and exporting demo mixes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
